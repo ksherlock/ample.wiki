@@ -6,6 +6,7 @@
 | ----| -------------| --------|
 | Delete | Enter Partial Emulation Mode | fn+delete for MacBook |
 | F12    | Reset |
+| Option-Enter | Toggle full screen |
 
 # Partial Emulation
 
@@ -34,7 +35,7 @@
 | Shift-F7 | Save State |
 | F8 | Frameskip Decrement |
 | F9 | Frameskip Increment |
-| F10 | Toggle throttle | No longer effective as of .227? |
+| F10 | Toggle throttle |  |
 | F11 | Show FPS |
 | Shift-F11 | Show Profiler |
 | F12 | Save Snapshot |
