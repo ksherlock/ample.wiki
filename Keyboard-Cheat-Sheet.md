@@ -20,7 +20,7 @@
 | ~      | Debugger break | When debugger active |
 | ~      | On screen display |
 | Option-Enter | Toggle full screen |
-| Page Down | Fast forward | while key down |
+| Page Down | Fast forward | fn+down arrow for MacBook; while key down |
 | F1 | UI Audit Unavailable |
 | Shift-F1 | UI Audit All |
 | F2 | UI Tape Start |
