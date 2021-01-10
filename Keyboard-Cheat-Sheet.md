@@ -43,7 +43,7 @@
 | Shift-F12 | Record MNG video |
 | Control-Shift-F12 | Record AVI video |
 | Option-Shift-F12 | Record rendered AVI video | 
-| Right Control-Right Option | Release Pointer | not implemented? |
+| Right Control-Right Option | Release Pointer | not yet implemented; reserved for future use. |
 | Shift-Scroll Lock | Paste Text | Not available on standard Mac keyboards? |
 
 ## Notes
