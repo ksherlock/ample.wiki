@@ -5,7 +5,7 @@
 | Key | Functionality| Comment |
 | ----| -------------| --------|
 | Delete | Enter Partial Emulation Mode | fn+delete for MacBook |
-| F12    | Reset |
+| F12    | Reset key |
 | Option-Enter | Toggle full screen |
 
 # Partial Emulation
