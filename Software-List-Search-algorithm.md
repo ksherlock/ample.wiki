@@ -22,9 +22,13 @@
 
 The search path for the disk images is:
 
-* `roms/apple2gs/mcs/music construction set (1986)(electronic arts)(disk 1 of 2).2mg`
-* `roms/apple2gs/mcs.zip`
-* `roms/apple2gs.zip`
+* `roms/$list/$name/$disk`
+* `roms/$list/$name.zip`
+* `roms/$list.zip`
 * `roms.zip`
-* above, but using `.7z` extension
-* `roms/apple2gs/music construction set (1986)(electronic arts)(disk 1 of 2).2mg`
+* `roms/$name/$disk`
+* `roms/$name.zip`
+* `roms/$machine/$disk`
+* `roms/$machine.zip`
+
+where `$machine` is the machine name (passed on the command line), `$name` is the software name (passed on the machine name), and `$list` is the software list name (`apple2gs`, `apple2_cass`, `apple2_flop_clcracked`, etc) where the definition is found, and `$disk` is the disk image name from the software list.  (The software lists are the `.xml` files in the `hash/` directory).  In the case of `apple2gs`, the `$list` name matches the `$machine name`.
