@@ -32,3 +32,5 @@ The search path for the disk images is:
 * `roms/$machine.zip`
 
 where `$machine` is the machine name (passed on the command line), `$name` is the software name (passed on the machine name), and `$list` is the software list name (`apple2gs`, `apple2_cass`, `apple2_flop_clcracked`, etc) where the definition is found, and `$disk` is the disk image name from the software list.  (The software lists are the `.xml` files in the `hash/` directory).  In the case of `apple2gs`, the `$list` name matches the `$machine name`.
+
+Compressed files may be in `.zip` or `.7z` format. `.zip` takes precedence.
